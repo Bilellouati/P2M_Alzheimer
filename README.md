@@ -17,8 +17,8 @@ Audio data preprocessing and feature extraction workspace.
 - `extract.py`  
   Script for extracting features from audio files.
 
-- `verif.py`  
-  Verification/validation script for processed audio or extracted outputs.
+- `crop.py`  
+  Cropping audios to obtain segments that contains the patient describing the image.
 
 - `Trial_model.py`  
   Experimental model script used for quick trials on extracted features.
